@@ -7,7 +7,7 @@
 
 ```bash
 python -m venv app\.venv
-app\.venv\Scripts\python -m pip install -r app\requirements.txt
+app\.venv\Scripts\python -m pip install -r app\requirements-dev.txt   # chỉ chạy ứng dụng: app\requirements.txt
 
 # 1. Huấn luyện một lần (~10 phút; tự tải Base.csv qua kagglehub nếu chưa có)
 app\.venv\Scripts\python app\train.py            # thêm --fast để bỏ bootstrap + thí nghiệm bỏ tuổi

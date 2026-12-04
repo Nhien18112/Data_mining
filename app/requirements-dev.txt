@@ -1,0 +1,5 @@
+# Training (train.py) and tests. Not needed to run the deployed app.
+-r requirements.txt
+joblib==1.6.0
+kagglehub==1.0.3
+pytest==9.2.0
